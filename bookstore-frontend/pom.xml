@@ -96,6 +96,23 @@
 
 </dependencies>
 
+
+
+  <distributionManagement>
+    <repository>
+        <id>nexus</id>
+        <name>Book_Store Release Nexus Repository</name>
+        <url>http://16.171.176.136:9980/mithuntechnologies/repository/Book_Store-release/</url>
+    </repository>
+
+    <snapshotRepository>
+        <id>nexus</id>
+        <name>Book_store Snapshot Nexus Repository</name>
+        <url>http://16.171.176.136:9980/mithuntechnologies/repository/Book_Store-snapshot/</url>
+    </snapshotRepository>
+
+</distributionManagement>
+
   <build>
     <finalName>bookstore-frontend</finalName>
   </build>
