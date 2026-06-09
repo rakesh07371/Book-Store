@@ -7,6 +7,28 @@
   <version>1.0-SNAPSHOT</version>
   <name>bookstore-frontend Maven Webapp</name>
   <url>http://maven.apache.org</url>
+
+<properties>
+
+    <!-- Java Version -->
+    <jdk.version>1.8</jdk.version>
+
+    <!-- Dependency Versions -->
+    <junit.version>3.8.1</junit.version>
+    <servlet.version>6.0.0</servlet.version>
+    <jsp.version>3.1.1</jsp.version>
+
+    <!-- SonarQube -->
+    <sonar.host.url>http://172.31.33.143:9000</sonar.host.url>
+    <sonar.login>admin</sonar.login>
+    <sonar.password>SonarQube@1234</sonar.password>
+
+    <!-- Encoding -->
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
+
+</properties>
+  
   <dependencies>
     <dependency>
       <groupId>junit</groupId>
